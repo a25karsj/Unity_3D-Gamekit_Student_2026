@@ -35,8 +35,8 @@ MonoBehaviour:
     Path: 
   meleeAttack:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 165963983
+      Data2: 1285894836
+      Data3: 1303538348
+      Data4: 1362923880
+    Path: event:/Player/PlayerMelee
