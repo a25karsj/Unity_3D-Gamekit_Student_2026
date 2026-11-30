@@ -415,7 +415,8 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
-
+                Debug.Log("Play land sound");
+                //Play land sound
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
@@ -525,6 +526,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
+            Debug.Log("Combo is" + throwing);
         }
 
         // This is called by an animation event when Ellen finishes swinging her staff.
