@@ -40,6 +40,16 @@ public class EllenAudio : MonoBehaviour
         
         //Debug.Log("Combo is " + comboValue);
     }
+
+    public void FootStepAudioPlay(string tag, GameObject footObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.footstepEvent);
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, footObj);
+        eventInstance.setParameterByNameWithLabel("SurfaceType", tag);
+        eventInstance.start();
+        eventInstance.release();
+        eventInstance.clearHandle();
+    }
     public void JumpAudioPlay()
     {
         RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent, transform.position);
