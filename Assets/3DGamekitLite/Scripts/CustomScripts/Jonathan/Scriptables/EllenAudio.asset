@@ -21,18 +21,18 @@ MonoBehaviour:
     Path: 
   jumpEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1428488707
+      Data2: 1073853766
+      Data3: -1263222127
+      Data4: -653153084
+    Path: event:/Player/Jump
   landEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1514017455
+      Data2: 1279290053
+      Data3: -49853563
+      Data4: -1745278650
+    Path: event:/Player/Landing
   meleeAttack:
     Guid:
       Data1: 165963983

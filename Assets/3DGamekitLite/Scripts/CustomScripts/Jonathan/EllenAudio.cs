@@ -40,4 +40,13 @@ public class EllenAudio : MonoBehaviour
         
         //Debug.Log("Combo is " + comboValue);
     }
+    public void JumpAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent, transform.position);
+    }
+
+    public void LandAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(ellenAudioData.landEvent, transform.position);
+    }
 }

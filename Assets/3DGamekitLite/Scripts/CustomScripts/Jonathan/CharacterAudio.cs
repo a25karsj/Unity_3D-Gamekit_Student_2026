@@ -6,9 +6,9 @@ using FMODUnity;
 public class CharacterAudio : ScriptableObject
 {
     [Header("Foley Sounds")]
-    [SerializeField]  private EventReference footstepEvent;
-    [SerializeField] private EventReference jumpEvent;
-    [SerializeField] private EventReference landEvent;
+    [SerializeField] public EventReference footstepEvent;
+    [SerializeField] public EventReference jumpEvent;
+    [SerializeField] public EventReference landEvent;
 
     [Header("Attack Sounds")] 
     [SerializeField]

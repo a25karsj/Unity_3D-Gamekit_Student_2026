@@ -418,13 +418,16 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
+                ellenAudio.LandAudioPlay();
                 Debug.Log("Play land sound");
-                //Play land sound
+                //This code detects when the character has just landed on the ground!
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
             {
-
+                ellenAudio.JumpAudioPlay();
+                Debug.Log("Play jump sound");
+             // This code detects when a character has just started jumping!
             }
 
             if (m_CurrentStateInfo.shortNameHash == m_HashHurt && m_PreviousCurrentStateInfo.shortNameHash != m_HashHurt)
