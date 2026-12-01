@@ -432,7 +432,8 @@ namespace Gamekit3D
 
             if (m_CurrentStateInfo.shortNameHash == m_HashHurt && m_PreviousCurrentStateInfo.shortNameHash != m_HashHurt)
             {
-
+               Debug.Log("Taking damage");
+               ellenAudio.DamageAudioPlay();    
             }
 
             if (m_CurrentStateInfo.shortNameHash == m_HashEllenDeath && m_PreviousCurrentStateInfo.shortNameHash != m_HashEllenDeath)

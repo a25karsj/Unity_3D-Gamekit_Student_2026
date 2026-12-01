@@ -33,6 +33,13 @@ MonoBehaviour:
       Data3: -49853563
       Data4: -1745278650
     Path: event:/Player/Landing
+  damageEvent:
+    Guid:
+      Data1: -213734677
+      Data2: 1317276479
+      Data3: 467205553
+      Data4: -54372602
+    Path: event:/Player/Damage
   meleeAttack:
     Guid:
       Data1: 165963983
