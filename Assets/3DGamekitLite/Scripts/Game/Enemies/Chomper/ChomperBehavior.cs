@@ -228,6 +228,7 @@ namespace Gamekit3D
 
         public void Death(Damageable.DamageMessage msg)
         {
+            chomperAudio.DeathAudioPlay();
             Vector3 pushForce = transform.position - msg.damageSource;
 
             pushForce.y = 0;

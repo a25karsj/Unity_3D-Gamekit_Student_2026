@@ -12,4 +12,11 @@ public class ChomperAudio : MonoBehaviour
             transform.position
         );
     }
+    public void DeathAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(
+            chomperAudioData.deathEvent,
+            transform.position
+        );
+    }
 }

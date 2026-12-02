@@ -70,6 +70,7 @@ namespace Gamekit3D
 
         public void Death(Damageable.DamageMessage msg)
         {
+            spitterAudio.DeathAudioPlay();
             Vector3 pushForce = transform.position - msg.damageSource;
 
             pushForce.y = 0;

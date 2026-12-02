@@ -54,3 +54,17 @@ MonoBehaviour:
       Data3: 403690378
       Data4: 900086818
     Path: event:/Enemy/Enemy_Spit
+  chomperBite:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  deathEvent:
+    Guid:
+      Data1: -1886921018
+      Data2: 1166203452
+      Data3: -1623849031
+      Data4: -761080817
+    Path: event:/Enemy/Enemy_Die

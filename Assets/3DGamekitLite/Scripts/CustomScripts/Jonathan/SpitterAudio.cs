@@ -12,4 +12,12 @@ public class SpitterAudio : MonoBehaviour
             transform.position
         );
     }
+    
+    public void DeathAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(
+            spitterAudioData.deathEvent,
+            transform.position
+        );
+    }
 }

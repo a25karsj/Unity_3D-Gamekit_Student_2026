@@ -61,3 +61,10 @@ MonoBehaviour:
       Data3: -1891037008
       Data4: -2027042844
     Path: event:/Enemy/Enemy_Bite
+  deathEvent:
+    Guid:
+      Data1: -1886921018
+      Data2: 1166203452
+      Data3: -1623849031
+      Data4: -761080817
+    Path: event:/Enemy/Enemy_Die
