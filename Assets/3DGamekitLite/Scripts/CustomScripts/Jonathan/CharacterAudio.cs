@@ -13,5 +13,7 @@ public class CharacterAudio : ScriptableObject
 
     [Header("Attack Sounds")] 
     [SerializeField]
-    public EventReference meleeAttack; 
+    public EventReference meleeAttack;
+    public EventReference spitterAttack;
+    public EventReference chomperBite;
 }

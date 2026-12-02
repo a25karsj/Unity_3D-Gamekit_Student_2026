@@ -33,6 +33,13 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  damageEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   meleeAttack:
     Guid:
       Data1: 0
@@ -40,3 +47,17 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  spitterAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  chomperBite:
+    Guid:
+      Data1: -1342717298
+      Data2: 1290184046
+      Data3: -1891037008
+      Data4: -2027042844
+    Path: event:/Enemy/Enemy_Bite

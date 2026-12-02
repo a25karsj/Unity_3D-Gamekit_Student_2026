@@ -4,7 +4,7 @@ using FMODUnity;
 
 public class EllenAudio : MonoBehaviour
 {
-
+    //We declare a variable of the type CharacterAudio which holds references to our FMOD events
     [SerializeField] private CharacterAudio ellenAudioData;
     private EventInstance meleeInstance;
     

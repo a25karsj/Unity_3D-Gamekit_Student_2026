@@ -2835,6 +2835,7 @@ GameObject:
   - component: {fileID: 65771025306039616}
   - component: {fileID: 114643127116660914}
   - component: {fileID: 195733995024529676}
+  - component: {fileID: 7579500286755686391}
   m_Layer: 23
   m_Name: Chomper
   m_TagString: Untagged
@@ -3026,6 +3027,19 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &7579500286755686391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722084123150156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e06b3b5e4cf290c449d54310992cf49d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChomperAudio
+  chomperAudioData: {fileID: 11400000, guid: 72fb647c4350ba64698d9c39dee000ac, type: 2}
 --- !u!1 &1737964142438470
 GameObject:
   m_ObjectHideFlags: 0

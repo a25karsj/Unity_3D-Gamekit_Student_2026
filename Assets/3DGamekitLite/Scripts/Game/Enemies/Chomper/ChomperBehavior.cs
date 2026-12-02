@@ -44,11 +44,12 @@ namespace Gamekit3D
         protected PlayerController m_Target = null;
         protected EnemyController m_Controller;
         protected TargetDistributor.TargetFollower m_FollowerInstance = null;
+        private ChomperAudio chomperAudio;
 
         protected void OnEnable()
         {
             m_Controller = GetComponentInChildren<EnemyController>();
-
+            chomperAudio = GetComponent<ChomperAudio>();
             originalPosition = transform.position;
 
             meleeWeapon.SetOwner(gameObject);
@@ -205,7 +206,9 @@ namespace Gamekit3D
 
         public void AttackEnd()
         {
+            chomperAudio.BiteAudioPlay();
             meleeWeapon.EndAttack();
+            Debug.Log("Enemy bites");
         }
 
         public void OnReceiveMessage(Message.MessageType type, object sender, object msg)

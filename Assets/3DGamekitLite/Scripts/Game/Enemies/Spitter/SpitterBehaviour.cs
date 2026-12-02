@@ -38,6 +38,7 @@ namespace Gamekit3D
 
         protected PlayerController m_Target = null;
         protected EnemyController m_Controller;
+        private SpitterAudio spitterAudio;
         protected bool m_Fleeing = false;
 
         protected Vector3 m_RememberedTargetPosition;
@@ -45,7 +46,7 @@ namespace Gamekit3D
         protected void OnEnable()
         {
             m_Controller = GetComponentInChildren<EnemyController>();
-
+            spitterAudio = GetComponent<SpitterAudio>();    
             m_Controller.animator.Play(hashIdleState, 0, Random.value);
 
             SceneLinkedSMB<SpitterBehaviour>.Initialise(m_Controller.animator, this);
@@ -122,7 +123,9 @@ namespace Gamekit3D
         
         public void Shoot()
         {
+            spitterAudio.AttackAudioPlay();
             rangeWeapon.Attack(m_RememberedTargetPosition);
+            Debug.Log("Enemy shoots");
         }
 
         public void TriggerAttack()
@@ -215,7 +218,7 @@ namespace Gamekit3D
 
         void OnEnable()
         {
-            m_Target = target as SpitterBehaviour;
+            m_Target = target as SpitterBehaviour;  
         }
 
         public override void OnInspectorGUI()
