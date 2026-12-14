@@ -12,7 +12,12 @@ public class AmbianceManager : MonoBehaviour
 {
     public static AmbianceManager Instance { get; private set; }
     
-    public AmbianceType currentAmbiance = AmbianceType.None;
+    //[SerializeField]  private AmbianceType currentAmbiance = AmbianceType.None;
+    
+   [SerializeField]  private StudioEventEmitter jungleEmitter, caveEmitter;
+   private StudioEventEmitter currentEmitter;
+    
+    
 
     private void Awake()
     {
@@ -41,10 +46,25 @@ public class AmbianceManager : MonoBehaviour
     {
         
     }
+// Compares the incoming AmbianceType and sets currentEmitter to the corresponding AmbianceEmitter
+    public void GetEmitter(AmbianceType ambianceType)
+    {
+        switch (ambianceType)
+        {
+            case AmbianceType.None:
+                break;
+            case AmbianceType.Jungle:
+                currentEmitter = jungleEmitter;
+                break;
+            case AmbianceType.Cave:
+                currentEmitter = caveEmitter;
+                break;
+        }
+    }
     
     public void  PlayAmbiance(AmbianceType ambType)
     {
-        currentAmbiance = ambType;
-        Debug.Log("Current ambiance is: " +  currentAmbiance);
+        GetEmitter(ambType);
+        currentEmitter.Play();
     }
 }
