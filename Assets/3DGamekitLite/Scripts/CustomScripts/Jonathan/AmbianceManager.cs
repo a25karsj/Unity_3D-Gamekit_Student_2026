@@ -3,9 +3,16 @@ using UnityEngine;
 using FMOD.Studio;
 using FMODUnity;
 
+public enum AmbianceType
+{
+ None, Jungle, Cave
+}
+
 public class AmbianceManager : MonoBehaviour
 {
     public static AmbianceManager Instance { get; private set; }
+    
+    public AmbianceType currentAmbiance = AmbianceType.None;
 
     private void Awake()
     {
@@ -33,5 +40,11 @@ public class AmbianceManager : MonoBehaviour
     void Update()
     {
         
+    }
+    
+    public void  PlayAmbiance(AmbianceType ambType)
+    {
+        currentAmbiance = ambType;
+        Debug.Log("Current ambiance is: " +  currentAmbiance);
     }
 }
