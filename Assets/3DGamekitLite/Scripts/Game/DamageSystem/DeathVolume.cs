@@ -18,7 +18,7 @@ namespace Gamekit3D
             if (pc != null)
             {
                 RuntimeManager.PlayOneShot(acidSplashEvent, other.transform.position);
-// This calls the player death method
+              // This calls the player death method
                 pc.Die(new Damageable.DamageMessage());
             }
 
