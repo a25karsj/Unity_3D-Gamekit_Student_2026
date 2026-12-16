@@ -12,7 +12,7 @@ public class AmbianceManager : MonoBehaviour
 {
     public static AmbianceManager Instance { get; private set; }
     
-    //[SerializeField]  private AmbianceType currentAmbiance = AmbianceType.None;
+        [SerializeField]  private AmbianceType currentAmbiance = AmbianceType.None;
     
    [SerializeField]  private StudioEventEmitter jungleEmitter, caveEmitter;
    private StudioEventEmitter currentEmitter;
@@ -62,9 +62,29 @@ public class AmbianceManager : MonoBehaviour
         }
     }
     
-    public void  PlayAmbiance(AmbianceType ambType)
+    public void PlayAmbiance(AmbianceType ambType)
     {
+        // Stop the currently playing ambiance
+        switch (currentAmbiance)
+        {
+            case AmbianceType.Jungle:
+                jungleEmitter.Stop();
+                break;
+
+            case AmbianceType.Cave:
+                caveEmitter.Stop();
+                break;
+        }
+
+        // Play the new ambiance
         GetEmitter(ambType);
-        currentEmitter.Play();
+
+        if (currentEmitter != null)
+        {
+            currentEmitter.Play();
+        }
+
+        // Remember which ambiance is now playing
+        currentAmbiance = ambType;
     }
 }
