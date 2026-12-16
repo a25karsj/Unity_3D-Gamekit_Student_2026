@@ -33,6 +33,13 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  damageEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   meleeAttack:
     Guid:
       Data1: 0
@@ -40,3 +47,66 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  spitterAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  chomperBite:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  deathEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  grenadierDeathEvent:
+    Guid:
+      Data1: -963783598
+      Data2: 1081098372
+      Data3: -694718556
+      Data4: -827722292
+    Path: event:/Gunner/Gunner_Death
+  grenadierDamageEvent:
+    Guid:
+      Data1: 168251716
+      Data2: 1088620905
+      Data3: 1195221680
+      Data4: -704400452
+    Path: event:/Gunner/Gunner_Take_Damage
+  grenadierShieldEvent:
+    Guid:
+      Data1: 763552859
+      Data2: 1246387792
+      Data3: 1003734687
+      Data4: 996868135
+    Path: event:/Gunner/Gunner_Lightning_Shield
+  grenadierGrenadeEvent:
+    Guid:
+      Data1: 1520830161
+      Data2: 1143529293
+      Data3: -29799531
+      Data4: 1037067041
+    Path: event:/Gunner/Gunner_Grenade
+  grenadierPunchEvent:
+    Guid:
+      Data1: -2143238398
+      Data2: 1337150854
+      Data3: -1743385171
+      Data4: -97242277
+    Path: event:/Gunner/Gunner_Punch
+  grenadierWalkEvent:
+    Guid:
+      Data1: 878073177
+      Data2: 1219927882
+      Data3: 2082496696
+      Data4: -1667007736
+    Path: event:/Gunner/Gunner_Walk

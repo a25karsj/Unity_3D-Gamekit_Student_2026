@@ -1,7 +1,8 @@
-﻿using System.Collections;
+﻿    using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
+using _3DGamekitLite.Scripts.CustomScripts.Jonathan;
 
 namespace Gamekit3D
 {
@@ -44,6 +45,7 @@ namespace Gamekit3D
 
         protected EnemyController m_EnemyController;
         protected NavMeshAgent m_NavMeshAgent;
+        private BossAudioScript bossAudio;
 
         public bool shieldUp { get { return shield.activeSelf; } }
 
@@ -73,6 +75,7 @@ namespace Gamekit3D
         {
             m_EnemyController = GetComponent<EnemyController>();
             m_NavMeshAgent = GetComponent<NavMeshAgent>();
+            bossAudio = GetComponent<BossAudioScript>();
 
             SceneLinkedSMB<GrenadierBehaviour>.Initialise(m_EnemyController.animator, this);
 
@@ -118,6 +121,7 @@ namespace Gamekit3D
 
         public void StartAttack()
         {
+            bossAudio.MeleeAttackPlay();
             fistWeapon.BeginAttack(true);
         }
 
@@ -128,17 +132,21 @@ namespace Gamekit3D
 
         public void Hit()
         {
+            bossAudio.DamageAudioPlay();    
             m_EnemyController.animator.SetTrigger(hashHitParam);
             m_CoreMaterial.SetColor("_Color2", Color.red);
         }
 
         public void Die()
         {
+            bossAudio.DeathAudioPlay();
             m_EnemyController.animator.SetTrigger(hashDeathParam);
         }
 
         public void ActivateShield()
         {
+            bossAudio.ShieldAudioPlay();
+            
             shield.SetActive(true);
             m_ShieldActivationTime = 3.0f;
             m_Damageable.SetColliderState(false);
@@ -162,7 +170,7 @@ namespace Gamekit3D
 
         public void PlayStep()
         {
-
+            bossAudio.WalkAudioPlay();
         }
 
         public void Shoot()
@@ -172,7 +180,7 @@ namespace Gamekit3D
             //the grenade is launched a couple of meters in "front" of the player, because it bounce and roll, to make it a bit ahrder for the player
             //to avoid it
             Vector3 target = transform.position + (toTarget - toTarget * 0.3f);
-
+            bossAudio.GrenadeAttackPlay();
             grenadeLauncher.Attack(target);
         }
 

@@ -19,4 +19,13 @@ public class CharacterAudio : ScriptableObject
 
     [Header("Death Sounds")] [SerializeField]
     public EventReference deathEvent;
+    
+    [Header("Grenadier Sounds")] [SerializeField]
+    public EventReference grenadierDeathEvent;
+    public EventReference grenadierDamageEvent;
+    public EventReference grenadierShieldEvent;
+    public EventReference grenadierGrenadeEvent;
+    public EventReference grenadierPunchEvent;
+    public EventReference grenadierWalkEvent;
+
 }
