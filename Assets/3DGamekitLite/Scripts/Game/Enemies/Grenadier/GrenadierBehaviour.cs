@@ -46,6 +46,7 @@ namespace Gamekit3D
         protected EnemyController m_EnemyController;
         protected NavMeshAgent m_NavMeshAgent;
         private BossAudioScript bossAudio;
+        //Added reference to the BossAudioScript here
 
         public bool shieldUp { get { return shield.activeSelf; } }
 
@@ -121,6 +122,7 @@ namespace Gamekit3D
 
         public void StartAttack()
         {
+            //This is where the boss starts his attack animation and where I play my sound
             bossAudio.MeleeAttackPlay();
             fistWeapon.BeginAttack(true);
         }
@@ -132,6 +134,7 @@ namespace Gamekit3D
 
         public void Hit()
         {
+            //This is where the boss takes a hit
             bossAudio.DamageAudioPlay();    
             m_EnemyController.animator.SetTrigger(hashHitParam);
             m_CoreMaterial.SetColor("_Color2", Color.red);
@@ -139,12 +142,14 @@ namespace Gamekit3D
 
         public void Die()
         {
+            //This is where the boss dies
             bossAudio.DeathAudioPlay();
             m_EnemyController.animator.SetTrigger(hashDeathParam);
         }
 
         public void ActivateShield()
         {
+            //This is where the boss activates his shield
             bossAudio.ShieldAudioPlay();
             
             shield.SetActive(true);
@@ -170,6 +175,7 @@ namespace Gamekit3D
 
         public void PlayStep()
         {
+            //This is where the boss PlayStep animation is located
             bossAudio.WalkAudioPlay();
         }
 
@@ -180,6 +186,7 @@ namespace Gamekit3D
             //the grenade is launched a couple of meters in "front" of the player, because it bounce and roll, to make it a bit ahrder for the player
             //to avoid it
             Vector3 target = transform.position + (toTarget - toTarget * 0.3f);
+            // This is where I play the sound when the boss launches his grenade
             bossAudio.GrenadeAttackPlay();
             grenadeLauncher.Attack(target);
         }

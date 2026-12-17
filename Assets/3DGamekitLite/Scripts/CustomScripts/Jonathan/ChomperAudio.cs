@@ -7,6 +7,7 @@ public class ChomperAudio : MonoBehaviour
 
     public void BiteAudioPlay()
     {
+        //This is where I play my oneshot for the bite attack
         RuntimeManager.PlayOneShot(
             chomperAudioData.chomperBite,
             transform.position
@@ -14,6 +15,7 @@ public class ChomperAudio : MonoBehaviour
     }
     public void DeathAudioPlay()
     {
+        //This is where I play my oneshot for the death sound
         RuntimeManager.PlayOneShot(
             chomperAudioData.deathEvent,
             transform.position

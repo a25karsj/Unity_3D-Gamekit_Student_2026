@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
 
 namespace Gamekit3D
 {
@@ -25,6 +26,7 @@ namespace Gamekit3D
 
         public GameObject explosionObject;
         public GameObject bounceObject;
+        [SerializeField] private EventReference explosionEvent;
 
         protected float m_SinceFired;
 
@@ -86,6 +88,8 @@ namespace Gamekit3D
 
         public void Explosion()
         {
+            RuntimeManager.PlayOneShot(explosionEvent, transform.position);
+            //This is where the explosion happens
             if (explosionObject)
             {
                 explosionObject.transform.SetParent(null);
