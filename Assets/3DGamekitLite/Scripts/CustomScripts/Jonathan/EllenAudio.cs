@@ -52,16 +52,19 @@ public class EllenAudio : MonoBehaviour
     }
     public void JumpAudioPlay()
     {
+        //This is where the jump audio plays
         RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent, transform.position);
     }
 
     public void LandAudioPlay()
     {
+        //This is where the landing audio plays
         RuntimeManager.PlayOneShot(ellenAudioData.landEvent, transform.position);
     }
     
     public void DamageAudioPlay()
     {
+        //This is where the Ellen taking damage audio plays
         RuntimeManager.PlayOneShot(ellenAudioData.damageEvent, transform.position);
     }
 }
